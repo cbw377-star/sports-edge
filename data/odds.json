@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:48:33.528638+00:00",
+  "updated_at": "2026-12-14T14:20:31.528434+00:00",
   "source": "The Odds API",
   "region": "us",
   "sports": {
@@ -12,9 +12,9 @@
         "away": "Tottenham Hotspur",
         "start": "2026-12-14T20:00:00Z",
         "odds": {
-          "Hull City": 4.411111111111111,
-          "Tottenham Hotspur": 1.8211111111111111,
-          "Draw": 3.651111111111111
+          "Hull City": 4.315555555555555,
+          "Tottenham Hotspur": 1.858888888888889,
+          "Draw": 3.561111111111111
         }
       },
       {
@@ -25,9 +25,9 @@
         "away": "Newcastle United",
         "start": "2026-12-19T12:30:00Z",
         "odds": {
-          "Brentford": 1.87,
-          "Newcastle United": 3.65,
-          "Draw": 3.9362500000000002
+          "Brentford": 1.9088888888888889,
+          "Newcastle United": 3.644444444444444,
+          "Draw": 3.8444444444444446
         }
       },
       {
@@ -38,9 +38,9 @@
         "away": "Coventry City",
         "start": "2026-12-19T15:00:00Z",
         "odds": {
-          "Bournemouth": 1.4,
-          "Coventry City": 7.1,
-          "Draw": 4.90625
+          "Bournemouth": 1.3744444444444444,
+          "Coventry City": 7.527777777777778,
+          "Draw": 5.0055555555555555
         }
       },
       {
@@ -51,9 +51,9 @@
         "away": "Fulham",
         "start": "2026-12-19T15:00:00Z",
         "odds": {
-          "Fulham": 4.3025,
-          "Leeds United": 1.80125,
-          "Draw": 3.6975000000000002
+          "Fulham": 4.344444444444445,
+          "Leeds United": 1.7944444444444443,
+          "Draw": 3.672222222222222
         }
       },
       {
@@ -64,9 +64,9 @@
         "away": "Hull City",
         "start": "2026-12-19T15:00:00Z",
         "odds": {
-          "Hull City": 11.44375,
-          "Manchester City": 1.19875,
-          "Draw": 7.33625
+          "Hull City": 11.283333333333333,
+          "Manchester City": 1.2044444444444444,
+          "Draw": 7.211111111111112
         }
       },
       {
@@ -77,9 +77,9 @@
         "away": "Tottenham Hotspur",
         "start": "2026-12-19T17:30:00Z",
         "odds": {
-          "Liverpool": 1.9137499999999998,
-          "Tottenham Hotspur": 3.63,
-          "Draw": 3.8425
+          "Liverpool": 1.9233333333333331,
+          "Tottenham Hotspur": 3.6599999999999997,
+          "Draw": 3.8000000000000003
         }
       },
       {
@@ -90,9 +90,9 @@
         "away": "Ipswich Town",
         "start": "2026-12-20T14:00:00Z",
         "odds": {
-          "Brighton and Hove Albion": 1.3499999999999999,
-          "Ipswich Town": 7.7,
-          "Draw": 5.2749999999999995
+          "Brighton and Hove Albion": 1.317777777777778,
+          "Ipswich Town": 8.555555555555555,
+          "Draw": 5.471111111111111
         }
       },
       {
@@ -103,9 +103,9 @@
         "away": "Crystal Palace",
         "start": "2026-12-20T14:00:00Z",
         "odds": {
-          "Crystal Palace": 3.2566666666666664,
-          "Sunderland": 2.2016666666666667,
-          "Draw": 3.3816666666666664
+          "Crystal Palace": 3.104444444444445,
+          "Sunderland": 2.281111111111111,
+          "Draw": 3.381111111111111
         }
       },
       {
@@ -116,9 +116,9 @@
         "away": "Everton",
         "start": "2026-12-20T14:00:00Z",
         "odds": {
-          "Everton": 3.6300000000000003,
-          "Nottingham Forest": 2.0366666666666666,
-          "Draw": 3.388333333333333
+          "Everton": 3.5122222222222224,
+          "Nottingham Forest": 2.1155555555555554,
+          "Draw": 3.3577777777777778
         }
       },
       {
@@ -129,9 +129,9 @@
         "away": "Manchester United",
         "start": "2026-12-20T16:30:00Z",
         "odds": {
-          "Arsenal": 1.405,
-          "Manchester United": 6.766666666666667,
-          "Draw": 4.9750000000000005
+          "Arsenal": 1.3455555555555556,
+          "Manchester United": 7.48888888888889,
+          "Draw": 5.272222222222222
         }
       },
       {
@@ -142,9 +142,9 @@
         "away": "Aston Villa",
         "start": "2026-12-21T20:00:00Z",
         "odds": {
-          "Aston Villa": 3.5416666666666665,
-          "Chelsea": 1.915,
-          "Draw": 3.8833333333333333
+          "Aston Villa": 3.4766666666666666,
+          "Chelsea": 1.9366666666666665,
+          "Draw": 3.841666666666667
         }
       },
       {
@@ -155,9 +155,9 @@
         "away": "Leeds United",
         "start": "2026-12-26T12:30:00Z",
         "odds": {
-          "Aston Villa": 2.26,
-          "Leeds United": 3.0033333333333334,
-          "Draw": 3.4166666666666665
+          "Aston Villa": 2.266,
+          "Leeds United": 3.0420000000000003,
+          "Draw": 3.442
         }
       },
       {
@@ -168,9 +168,9 @@
         "away": "Bournemouth",
         "start": "2026-12-26T15:00:00Z",
         "odds": {
-          "Bournemouth": 3.17,
-          "Tottenham Hotspur": 2.1733333333333333,
-          "Draw": 3.473333333333333
+          "Bournemouth": 3.2640000000000002,
+          "Tottenham Hotspur": 2.1260000000000003,
+          "Draw": 3.54
         }
       },
       {
@@ -181,9 +181,9 @@
         "away": "Brentford",
         "start": "2026-12-26T15:00:00Z",
         "odds": {
-          "Brentford": 1.8399999999999999,
-          "Ipswich Town": 3.783333333333333,
-          "Draw": 3.8833333333333333
+          "Brentford": 1.8240000000000003,
+          "Ipswich Town": 3.8600000000000003,
+          "Draw": 3.9200000000000004
         }
       },
       {
@@ -194,9 +194,9 @@
         "away": "Brighton and Hove Albion",
         "start": "2026-12-26T15:00:00Z",
         "odds": {
-          "Brighton and Hove Albion": 2.11,
-          "Fulham": 3.2900000000000005,
-          "Draw": 3.4933333333333336
+          "Brighton and Hove Albion": 2.008,
+          "Fulham": 3.556,
+          "Draw": 3.5380000000000003
         }
       },
       {
@@ -207,9 +207,9 @@
         "away": "Sunderland",
         "start": "2026-12-26T15:00:00Z",
         "odds": {
-          "Everton": 1.9833333333333332,
-          "Sunderland": 3.8833333333333333,
-          "Draw": 3.2866666666666666
+          "Everton": 1.966,
+          "Sunderland": 3.9199999999999995,
+          "Draw": 3.372
         }
       },
       {
@@ -220,9 +220,9 @@
         "away": "Liverpool",
         "start": "2026-12-26T17:30:00Z",
         "odds": {
-          "Hull City": 5.266666666666667,
-          "Liverpool": 1.55,
-          "Draw": 4.333333333333333
+          "Hull City": 5.75,
+          "Liverpool": 1.514,
+          "Draw": 4.4799999999999995
         }
       },
       {
@@ -233,9 +233,9 @@
         "away": "Manchester City",
         "start": "2026-12-26T20:00:00Z",
         "odds": {
-          "Manchester City": 1.8099999999999998,
-          "Newcastle United": 3.8166666666666664,
-          "Draw": 3.966666666666667
+          "Manchester City": 1.8080000000000003,
+          "Newcastle United": 3.87,
+          "Draw": 4.0
         }
       },
       {
@@ -246,9 +246,9 @@
         "away": "Chelsea",
         "start": "2026-12-27T14:00:00Z",
         "odds": {
-          "Chelsea": 1.7833333333333332,
-          "Coventry City": 3.85,
-          "Draw": 4.0
+          "Chelsea": 1.7866666666666668,
+          "Coventry City": 3.891666666666667,
+          "Draw": 4.05
         }
       },
       {
@@ -259,9 +259,9 @@
         "away": "Nottingham Forest",
         "start": "2026-12-27T16:30:00Z",
         "odds": {
-          "Manchester United": 2.07,
-          "Nottingham Forest": 3.2199999999999998,
-          "Draw": 3.55
+          "Manchester United": 2.0966666666666667,
+          "Nottingham Forest": 3.2266666666666666,
+          "Draw": 3.605
         }
       },
       {
@@ -272,84 +272,144 @@
         "away": "Arsenal",
         "start": "2026-12-27T19:00:00Z",
         "odds": {
-          "Arsenal": 1.43,
-          "Crystal Palace": 6.25,
-          "Draw": 4.6
+          "Arsenal": 1.445,
+          "Crystal Palace": 6.383333333333333,
+          "Draw": 4.741666666666666
         }
       }
     ],
     "baseball": [],
     "basketball": [
       {
-        "id": "e7d2881a1bd0c61f732933569147c0e1",
+        "id": "f4d948ed327d7ce30cc713731b47fee0",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Brooklyn Nets",
-        "away": "Boston Celtics",
-        "start": "2026-12-13T20:10:00Z",
+        "home": "Detroit Pistons",
+        "away": "Brooklyn Nets",
+        "start": "2026-12-15T00:10:00Z",
         "odds": {
-          "Boston Celtics": 1.1716666666666666,
-          "Brooklyn Nets": 5.093333333333334
+          "Brooklyn Nets": 3.591111111111111,
+          "Detroit Pistons": 1.3111111111111111
         }
       },
       {
-        "id": "61b7d7b7751ca34c201d398804342eea",
+        "id": "a3ab4b705b9367f188a0e2d2d6f99258",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Oklahoma City Thunder",
+        "home": "Charlotte Hornets",
         "away": "Toronto Raptors",
-        "start": "2026-12-13T20:42:00Z",
+        "start": "2026-12-15T00:10:00Z",
         "odds": {
-          "Oklahoma City Thunder": 1.3466666666666667,
-          "Toronto Raptors": 3.1633333333333336
+          "Charlotte Hornets": 1.96,
+          "Toronto Raptors": 1.8633333333333333
         }
       },
       {
-        "id": "da1f721bc9aa6db90dd73d1f7796417b",
+        "id": "8c46b2e825f00219fbdec92b9216d252",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Indiana Pacers",
-        "away": "Detroit Pistons",
-        "start": "2026-12-13T22:10:00Z",
+        "home": "Orlando Magic",
+        "away": "Philadelphia 76ers",
+        "start": "2026-12-15T00:10:00Z",
         "odds": {
-          "Detroit Pistons": 1.8377777777777777,
-          "Indiana Pacers": 2.0055555555555555
+          "Orlando Magic": 2.0733333333333333,
+          "Philadelphia 76ers": 1.7855555555555556
         }
       },
       {
-        "id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+        "id": "d046e964a12354295244efb4fedeff55",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Boston Celtics",
+        "away": "Washington Wizards",
+        "start": "2026-12-15T00:40:00Z",
+        "odds": {
+          "Boston Celtics": 1.2522222222222221,
+          "Washington Wizards": 4.123333333333333
+        }
+      },
+      {
+        "id": "c4840ea749393e514e5c22fa27b3ee75",
         "league": "NBA",
         "sport_key": "basketball_nba",
         "home": "Chicago Bulls",
-        "away": "Houston Rockets",
-        "start": "2026-12-13T23:10:00Z",
+        "away": "Miami Heat",
+        "start": "2026-12-15T01:10:00Z",
         "odds": {
-          "Chicago Bulls": 4.232222222222223,
-          "Houston Rockets": 1.2433333333333332
+          "Chicago Bulls": 3.45,
+          "Miami Heat": 1.33
         }
       },
       {
-        "id": "ad23131e87eabaccf5cc629e9f93d8e3",
+        "id": "c1a10c3775ac149135effcb2e95d48e8",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "San Antonio Spurs",
-        "away": "Los Angeles Clippers",
-        "start": "2026-12-14T00:10:00Z",
+        "home": "Dallas Mavericks",
+        "away": "Milwaukee Bucks",
+        "start": "2026-12-15T01:10:00Z",
         "odds": {
-          "Los Angeles Clippers": 2.99,
-          "San Antonio Spurs": 1.4177777777777778
+          "Dallas Mavericks": 1.358888888888889,
+          "Milwaukee Bucks": 3.2755555555555556
         }
       },
       {
-        "id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+        "id": "288428111619a0d62ffbfe45224bf9f9",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Sacramento Kings",
+        "home": "Memphis Grizzlies",
+        "away": "Golden State Warriors",
+        "start": "2026-12-15T01:10:00Z",
+        "odds": {
+          "Golden State Warriors": 1.8400000000000003,
+          "Memphis Grizzlies": 1.9944444444444445
+        }
+      },
+      {
+        "id": "ed41f375a2f17a48806f9238016f5ff9",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Houston Rockets",
+        "away": "New York Knicks",
+        "start": "2026-12-15T01:40:00Z",
+        "odds": {
+          "Houston Rockets": 1.5544444444444445,
+          "New York Knicks": 2.518888888888889
+        }
+      },
+      {
+        "id": "18b48d840f42cf5c005542fcfa5aa5d3",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Phoenix Suns",
+        "away": "Atlanta Hawks",
+        "start": "2026-12-15T02:10:00Z",
+        "odds": {
+          "Atlanta Hawks": 2.0433333333333334,
+          "Phoenix Suns": 1.8055555555555556
+        }
+      },
+      {
+        "id": "522e09623b9c203304b3d3d82d727fd4",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Utah Jazz",
+        "away": "Minnesota Timberwolves",
+        "start": "2026-12-15T02:10:00Z",
+        "odds": {
+          "Minnesota Timberwolves": 1.5044444444444443,
+          "Utah Jazz": 2.6533333333333333
+        }
+      },
+      {
+        "id": "d14b3874b13c4a8222d11b881936eb0f",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Los Angeles Lakers",
         "away": "New Orleans Pelicans",
-        "start": "2026-12-14T02:10:00Z",
+        "start": "2026-12-15T03:10:00Z",
         "odds": {
-          "New Orleans Pelicans": 1.54,
-          "Sacramento Kings": 2.5655555555555556
+          "Los Angeles Lakers": 1.3722222222222222,
+          "New Orleans Pelicans": 3.19
         }
       }
     ]
