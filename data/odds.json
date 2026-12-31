@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:36:44.923379+00:00",
+  "updated_at": "2026-12-31T19:55:47.387687+00:00",
   "source": "The Odds API",
   "region": "us",
   "sports": {
@@ -12,9 +12,9 @@
         "away": "Everton",
         "start": "2027-01-01T20:00:00Z",
         "odds": {
-          "Everton": 4.551428571428572,
-          "Leeds United": 1.8042857142857145,
-          "Draw": 3.5785714285714287
+          "Everton": 4.571428571428571,
+          "Leeds United": 1.81,
+          "Draw": 3.57
         }
       },
       {
@@ -25,9 +25,9 @@
         "away": "Manchester United",
         "start": "2027-01-02T12:30:00Z",
         "odds": {
-          "Brighton and Hove Albion": 1.8057142857142858,
-          "Manchester United": 3.882857142857143,
-          "Draw": 4.034285714285714
+          "Brighton and Hove Albion": 1.8042857142857145,
+          "Manchester United": 3.891428571428571,
+          "Draw": 4.054285714285714
         }
       },
       {
@@ -38,9 +38,9 @@
         "away": "Ipswich Town",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Arsenal": 1.1714285714285713,
-          "Ipswich Town": 13.845714285714285,
-          "Draw": 7.651428571428572
+          "Arsenal": 1.1614285714285713,
+          "Ipswich Town": 14.407142857142857,
+          "Draw": 7.885714285714286
         }
       },
       {
@@ -51,9 +51,9 @@
         "away": "Crystal Palace",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Brentford": 1.6114285714285717,
-          "Crystal Palace": 4.945714285714286,
-          "Draw": 4.2299999999999995
+          "Brentford": 1.612857142857143,
+          "Crystal Palace": 4.9957142857142856,
+          "Draw": 4.261428571428572
         }
       },
       {
@@ -64,9 +64,9 @@
         "away": "Coventry City",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Coventry City": 9.651428571428571,
-          "Liverpool": 1.247142857142857,
-          "Draw": 6.732857142857143
+          "Coventry City": 10.10142857142857,
+          "Liverpool": 1.237142857142857,
+          "Draw": 6.761428571428572
         }
       },
       {
@@ -77,8 +77,8 @@
         "away": "Fulham",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Fulham": 4.085714285714286,
-          "Nottingham Forest": 1.8885714285714283,
+          "Fulham": 4.132857142857143,
+          "Nottingham Forest": 1.8957142857142857,
           "Draw": 3.507142857142857
         }
       },
@@ -90,9 +90,9 @@
         "away": "Hull City",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Hull City": 3.9657142857142853,
-          "Sunderland": 1.9928571428571427,
-          "Draw": 3.3314285714285714
+          "Hull City": 3.9614285714285713,
+          "Sunderland": 2.0028571428571427,
+          "Draw": 3.3128571428571427
         }
       },
       {
@@ -103,9 +103,9 @@
         "away": "Aston Villa",
         "start": "2027-01-02T17:30:00Z",
         "odds": {
-          "Aston Villa": 2.8742857142857146,
-          "Bournemouth": 2.2785714285714285,
-          "Draw": 3.66
+          "Aston Villa": 2.8757142857142854,
+          "Bournemouth": 2.281428571428571,
+          "Draw": 3.6614285714285715
         }
       },
       {
@@ -116,9 +116,9 @@
         "away": "Newcastle United",
         "start": "2027-01-03T14:00:00Z",
         "odds": {
-          "Chelsea": 1.76,
-          "Newcastle United": 4.0685714285714285,
-          "Draw": 4.038571428571428
+          "Chelsea": 1.7428571428571427,
+          "Newcastle United": 4.148571428571429,
+          "Draw": 4.054285714285714
         }
       },
       {
@@ -129,9 +129,9 @@
         "away": "Tottenham Hotspur",
         "start": "2027-01-03T16:30:00Z",
         "odds": {
-          "Manchester City": 1.662857142857143,
-          "Tottenham Hotspur": 4.517142857142857,
-          "Draw": 4.180000000000001
+          "Manchester City": 1.6642857142857144,
+          "Tottenham Hotspur": 4.58,
+          "Draw": 4.178571428571429
         }
       },
       {
@@ -142,9 +142,9 @@
         "away": "Brentford",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Arsenal": 1.5325,
-          "Brentford": 5.375,
-          "Draw": 4.425
+          "Arsenal": 1.532,
+          "Brentford": 5.470000000000001,
+          "Draw": 4.42
         }
       },
       {
@@ -155,9 +155,9 @@
         "away": "Aston Villa",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Aston Villa": 2.4050000000000002,
-          "Everton": 2.785,
-          "Draw": 3.4924999999999997
+          "Aston Villa": 2.414,
+          "Everton": 2.802,
+          "Draw": 3.5140000000000002
         }
       },
       {
@@ -168,9 +168,9 @@
         "away": "Bournemouth",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Bournemouth": 4.3,
-          "Brighton and Hove Albion": 1.7075,
-          "Draw": 4.0875
+          "Bournemouth": 4.36,
+          "Brighton and Hove Albion": 1.7120000000000002,
+          "Draw": 4.09
         }
       },
       {
@@ -181,9 +181,9 @@
         "away": "Hull City",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Hull City": 5.325,
-          "Nottingham Forest": 1.605,
-          "Draw": 3.9875
+          "Hull City": 5.67,
+          "Nottingham Forest": 1.568,
+          "Draw": 4.05
         }
       },
       {
@@ -194,9 +194,9 @@
         "away": "Liverpool",
         "start": "2027-01-05T20:15:00Z",
         "odds": {
-          "Liverpool": 1.69,
-          "Sunderland": 4.6,
-          "Draw": 3.9625
+          "Liverpool": 1.6759999999999997,
+          "Sunderland": 4.74,
+          "Draw": 4.0
         }
       },
       {
@@ -207,9 +207,9 @@
         "away": "Chelsea",
         "start": "2027-01-06T19:30:00Z",
         "odds": {
-          "Chelsea": 1.8675000000000002,
-          "Crystal Palace": 3.8375,
-          "Draw": 3.725
+          "Chelsea": 1.782,
+          "Crystal Palace": 4.13,
+          "Draw": 3.8600000000000003
         }
       },
       {
@@ -220,9 +220,9 @@
         "away": "Coventry City",
         "start": "2027-01-06T19:30:00Z",
         "odds": {
-          "Coventry City": 3.2225,
-          "Ipswich Town": 2.1275,
-          "Draw": 3.545
+          "Coventry City": 3.2016666666666667,
+          "Ipswich Town": 2.1183333333333336,
+          "Draw": 3.58
         }
       },
       {
@@ -233,9 +233,9 @@
         "away": "Tottenham Hotspur",
         "start": "2027-01-06T19:30:00Z",
         "odds": {
-          "Fulham": 3.3325,
-          "Tottenham Hotspur": 2.0625,
-          "Draw": 3.62
+          "Fulham": 3.34,
+          "Tottenham Hotspur": 2.063333333333333,
+          "Draw": 3.5766666666666667
         }
       },
       {
@@ -246,9 +246,22 @@
         "away": "Manchester City",
         "start": "2027-01-06T20:15:00Z",
         "odds": {
-          "Leeds United": 3.1025,
-          "Manchester City": 2.1574999999999998,
-          "Draw": 3.6
+          "Leeds United": 3.4150000000000005,
+          "Manchester City": 2.0166666666666666,
+          "Draw": 3.6999999999999997
+        }
+      },
+      {
+        "id": "78e49eb1ce1717190332ff4e7c3292dd",
+        "league": "EPL",
+        "sport_key": "soccer_epl",
+        "home": "Manchester United",
+        "away": "Newcastle United",
+        "start": "2027-01-07T20:00:00Z",
+        "odds": {
+          "Manchester United": 2.035,
+          "Newcastle United": 3.2725,
+          "Draw": 3.75
         }
       }
     ],
@@ -260,10 +273,10 @@
         "sport_key": "basketball_nba",
         "home": "Charlotte Hornets",
         "away": "San Antonio Spurs",
-        "start": "2026-12-31T18:10:00Z",
+        "start": "2026-12-31T18:11:00Z",
         "odds": {
-          "Charlotte Hornets": 3.898888888888889,
-          "San Antonio Spurs": 1.2744444444444445
+          "Charlotte Hornets": 10.291666666666666,
+          "San Antonio Spurs": 1.0516666666666667
         }
       },
       {
@@ -274,8 +287,8 @@
         "away": "Milwaukee Bucks",
         "start": "2026-12-31T20:10:00Z",
         "odds": {
-          "Atlanta Hawks": 1.231111111111111,
-          "Milwaukee Bucks": 4.354444444444444
+          "Atlanta Hawks": 1.1966666666666665,
+          "Milwaukee Bucks": 4.872222222222223
         }
       },
       {
@@ -286,8 +299,8 @@
         "away": "Los Angeles Clippers",
         "start": "2026-12-31T20:10:00Z",
         "odds": {
-          "Cleveland Cavaliers": 1.1833333333333331,
-          "Los Angeles Clippers": 5.050000000000001
+          "Cleveland Cavaliers": 1.221111111111111,
+          "Los Angeles Clippers": 4.504444444444444
         }
       },
       {
@@ -298,8 +311,8 @@
         "away": "Orlando Magic",
         "start": "2026-12-31T20:10:00Z",
         "odds": {
-          "Indiana Pacers": 1.69,
-          "Orlando Magic": 2.2222222222222223
+          "Indiana Pacers": 1.8222222222222224,
+          "Orlando Magic": 2.0266666666666664
         }
       },
       {
@@ -310,8 +323,8 @@
         "away": "Denver Nuggets",
         "start": "2026-12-31T21:10:00Z",
         "odds": {
-          "Denver Nuggets": 1.7425,
-          "Minnesota Timberwolves": 2.1375
+          "Denver Nuggets": 1.7977777777777777,
+          "Minnesota Timberwolves": 2.06
         }
       },
       {
@@ -322,8 +335,8 @@
         "away": "Brooklyn Nets",
         "start": "2026-12-31T23:10:00Z",
         "odds": {
-          "Brooklyn Nets": 1.5766666666666669,
-          "Sacramento Kings": 2.4566666666666666
+          "Brooklyn Nets": 1.5033333333333332,
+          "Sacramento Kings": 2.658888888888889
         }
       },
       {
@@ -334,8 +347,8 @@
         "away": "Los Angeles Lakers",
         "start": "2027-01-01T01:10:00Z",
         "odds": {
-          "Los Angeles Lakers": 1.1488888888888888,
-          "New Orleans Pelicans": 5.79111111111111
+          "Los Angeles Lakers": 1.1788888888888889,
+          "New Orleans Pelicans": 5.183333333333334
         }
       },
       {
@@ -346,8 +359,8 @@
         "away": "Miami Heat",
         "start": "2027-01-01T01:10:00Z",
         "odds": {
-          "Miami Heat": 2.1177777777777775,
-          "Oklahoma City Thunder": 1.7522222222222221
+          "Miami Heat": 2.101111111111111,
+          "Oklahoma City Thunder": 1.7644444444444445
         }
       },
       {
@@ -358,8 +371,8 @@
         "away": "New York Knicks",
         "start": "2027-01-01T02:10:00Z",
         "odds": {
-          "New York Knicks": 1.7485714285714287,
-          "Phoenix Suns": 2.1228571428571428
+          "New York Knicks": 1.7255555555555555,
+          "Phoenix Suns": 2.1688888888888886
         }
       }
     ]
