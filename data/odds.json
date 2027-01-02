@@ -1,22 +1,9 @@
 {
-  "updated_at": "2027-01-01T19:56:38.002136+00:00",
+  "updated_at": "2027-01-02T06:36:04.941810+00:00",
   "source": "The Odds API",
   "region": "us",
   "sports": {
     "soccer": [
-      {
-        "id": "13207f9928ae7f8b9c7649a7cd22d9db",
-        "league": "EPL",
-        "sport_key": "soccer_epl",
-        "home": "Leeds United",
-        "away": "Everton",
-        "start": "2027-01-01T20:00:00Z",
-        "odds": {
-          "Everton": 4.778571428571429,
-          "Leeds United": 1.81,
-          "Draw": 3.455714285714286
-        }
-      },
       {
         "id": "463e4b62d1ce56e5db8c960ad4543782",
         "league": "EPL",
@@ -25,9 +12,9 @@
         "away": "Manchester United",
         "start": "2027-01-02T12:30:00Z",
         "odds": {
-          "Brighton and Hove Albion": 1.7714285714285716,
-          "Manchester United": 4.032857142857142,
-          "Draw": 4.1085714285714285
+          "Brighton and Hove Albion": 1.75,
+          "Manchester United": 4.124285714285714,
+          "Draw": 4.164285714285714
         }
       },
       {
@@ -38,9 +25,9 @@
         "away": "Ipswich Town",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Arsenal": 1.1442857142857144,
-          "Ipswich Town": 16.894285714285715,
-          "Draw": 8.338571428571429
+          "Arsenal": 1.1428571428571428,
+          "Ipswich Town": 17.485714285714288,
+          "Draw": 8.301428571428572
         }
       },
       {
@@ -51,9 +38,9 @@
         "away": "Crystal Palace",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Brentford": 1.5614285714285714,
-          "Crystal Palace": 5.501428571428571,
-          "Draw": 4.387142857142857
+          "Brentford": 1.5314285714285716,
+          "Crystal Palace": 5.815714285714286,
+          "Draw": 4.417142857142857
         }
       },
       {
@@ -64,9 +51,9 @@
         "away": "Coventry City",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Coventry City": 10.667142857142858,
-          "Liverpool": 1.2242857142857144,
-          "Draw": 6.945714285714286
+          "Coventry City": 10.891428571428571,
+          "Liverpool": 1.2157142857142857,
+          "Draw": 7.0042857142857144
         }
       },
       {
@@ -77,9 +64,9 @@
         "away": "Fulham",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Fulham": 4.214285714285714,
-          "Nottingham Forest": 1.8800000000000001,
-          "Draw": 3.54
+          "Fulham": 4.327142857142857,
+          "Nottingham Forest": 1.8771428571428572,
+          "Draw": 3.492857142857143
         }
       },
       {
@@ -90,9 +77,9 @@
         "away": "Hull City",
         "start": "2027-01-02T15:00:00Z",
         "odds": {
-          "Hull City": 4.018571428571429,
-          "Sunderland": 2.025714285714286,
-          "Draw": 3.244285714285714
+          "Hull City": 4.291428571428571,
+          "Sunderland": 1.9985714285714287,
+          "Draw": 3.142857142857143
         }
       },
       {
@@ -103,9 +90,9 @@
         "away": "Aston Villa",
         "start": "2027-01-02T17:30:00Z",
         "odds": {
-          "Aston Villa": 3.0485714285714285,
-          "Bournemouth": 2.1928571428571426,
-          "Draw": 3.6757142857142857
+          "Aston Villa": 3.0614285714285714,
+          "Bournemouth": 2.1942857142857144,
+          "Draw": 3.652857142857143
         }
       },
       {
@@ -116,9 +103,9 @@
         "away": "Newcastle United",
         "start": "2027-01-03T14:00:00Z",
         "odds": {
-          "Chelsea": 1.76,
-          "Newcastle United": 4.164285714285714,
-          "Draw": 4.041428571428571
+          "Chelsea": 1.7614285714285713,
+          "Newcastle United": 4.145714285714286,
+          "Draw": 4.024285714285714
         }
       },
       {
@@ -129,9 +116,9 @@
         "away": "Tottenham Hotspur",
         "start": "2027-01-03T16:30:00Z",
         "odds": {
-          "Manchester City": 1.6628571428571426,
-          "Tottenham Hotspur": 4.655714285714287,
-          "Draw": 4.18
+          "Manchester City": 1.6785714285714286,
+          "Tottenham Hotspur": 4.615714285714286,
+          "Draw": 4.127142857142857
         }
       },
       {
@@ -142,9 +129,9 @@
         "away": "Brentford",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Arsenal": 1.53,
-          "Brentford": 5.478571428571429,
-          "Draw": 4.427142857142857
+          "Arsenal": 1.5285714285714285,
+          "Brentford": 5.477142857142858,
+          "Draw": 4.441428571428571
         }
       },
       {
@@ -155,9 +142,9 @@
         "away": "Aston Villa",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Aston Villa": 2.4057142857142857,
-          "Everton": 2.7842857142857143,
-          "Draw": 3.532857142857143
+          "Aston Villa": 2.2285714285714286,
+          "Everton": 3.04,
+          "Draw": 3.544285714285714
         }
       },
       {
@@ -181,9 +168,9 @@
         "away": "Hull City",
         "start": "2027-01-05T19:30:00Z",
         "odds": {
-          "Hull City": 5.68,
+          "Hull City": 5.662857142857143,
           "Nottingham Forest": 1.5714285714285714,
-          "Draw": 4.055714285714286
+          "Draw": 4.048571428571429
         }
       },
       {
@@ -194,9 +181,9 @@
         "away": "Liverpool",
         "start": "2027-01-05T20:15:00Z",
         "odds": {
-          "Liverpool": 1.6685714285714286,
-          "Sunderland": 4.732857142857143,
-          "Draw": 4.042857142857143
+          "Liverpool": 1.6528571428571428,
+          "Sunderland": 4.7871428571428565,
+          "Draw": 4.054285714285714
         }
       },
       {
@@ -208,8 +195,8 @@
         "start": "2027-01-06T19:30:00Z",
         "odds": {
           "Chelsea": 1.782857142857143,
-          "Crystal Palace": 4.098571428571429,
-          "Draw": 3.8728571428571428
+          "Crystal Palace": 4.095714285714286,
+          "Draw": 3.8814285714285712
         }
       },
       {
@@ -235,7 +222,7 @@
         "odds": {
           "Fulham": 3.3742857142857146,
           "Tottenham Hotspur": 2.07,
-          "Draw": 3.5785714285714287
+          "Draw": 3.577142857142857
         }
       },
       {
@@ -246,9 +233,9 @@
         "away": "Manchester City",
         "start": "2027-01-06T20:15:00Z",
         "odds": {
-          "Leeds United": 3.1814285714285715,
-          "Manchester City": 2.1185714285714288,
-          "Draw": 3.6142857142857143
+          "Leeds United": 3.087142857142857,
+          "Manchester City": 2.1785714285714284,
+          "Draw": 3.617142857142857
         }
       },
       {
@@ -259,84 +246,132 @@
         "away": "Newcastle United",
         "start": "2027-01-07T20:00:00Z",
         "odds": {
-          "Manchester United": 2.031428571428571,
-          "Newcastle United": 3.2542857142857144,
-          "Draw": 3.7842857142857147
+          "Manchester United": 1.997142857142857,
+          "Newcastle United": 3.317142857142857,
+          "Draw": 3.8514285714285714
         }
       }
     ],
     "baseball": [],
     "basketball": [
       {
-        "id": "6aaf2faa33b42f9639075b084d480ddb",
+        "id": "52c3d3c0342683f1f7798a376a252ea6",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Washington Wizards",
-        "away": "San Antonio Spurs",
-        "start": "2027-01-01T22:10:00Z",
+        "home": "Charlotte Hornets",
+        "away": "Cleveland Cavaliers",
+        "start": "2027-01-02T18:10:00Z",
         "odds": {
-          "San Antonio Spurs": 1.1755555555555555,
-          "Washington Wizards": 5.213333333333334
+          "Charlotte Hornets": 2.24,
+          "Cleveland Cavaliers": 1.68625
         }
       },
       {
-        "id": "fd7f1e2627194d4c3aac56e52b2313f2",
+        "id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Detroit Pistons",
-        "away": "Orlando Magic",
-        "start": "2027-01-02T00:40:00Z",
+        "home": "Denver Nuggets",
+        "away": "New York Knicks",
+        "start": "2027-01-02T22:10:00Z",
         "odds": {
-          "Detroit Pistons": 1.3955555555555554,
-          "Orlando Magic": 3.0811111111111114
+          "Denver Nuggets": 1.525,
+          "New York Knicks": 2.6125
         }
       },
       {
-        "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+        "id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Toronto Raptors",
-        "away": "Los Angeles Clippers",
-        "start": "2027-01-02T00:40:00Z",
+        "home": "Indiana Pacers",
+        "away": "Minnesota Timberwolves",
+        "start": "2027-01-03T00:10:00Z",
         "odds": {
-          "Los Angeles Clippers": 4.046666666666667,
-          "Toronto Raptors": 1.2577777777777779
+          "Indiana Pacers": 2.22,
+          "Minnesota Timberwolves": 1.6949999999999998
         }
       },
       {
-        "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+        "id": "96a3741b1258a8a7e316ccab01eeb271",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Milwaukee Bucks",
-        "away": "Philadelphia 76ers",
-        "start": "2027-01-02T01:10:00Z",
+        "home": "New Orleans Pelicans",
+        "away": "Miami Heat",
+        "start": "2027-01-03T00:10:00Z",
         "odds": {
-          "Milwaukee Bucks": 5.237777777777778,
-          "Philadelphia 76ers": 1.1744444444444444
+          "Miami Heat": 1.42625,
+          "New Orleans Pelicans": 2.9475
         }
       },
       {
-        "id": "73848306120bddb1683f27c1ce84357a",
+        "id": "024295dee1d8fc6528906b7700f1d87a",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Houston Rockets",
+        "home": "Atlanta Hawks",
         "away": "Dallas Mavericks",
-        "start": "2027-01-02T01:40:00Z",
+        "start": "2027-01-03T00:40:00Z",
         "odds": {
-          "Dallas Mavericks": 6.135555555555555,
-          "Houston Rockets": 1.1388888888888888
+          "Atlanta Hawks": 1.4316666666666666,
+          "Dallas Mavericks": 2.9166666666666665
         }
       },
       {
-        "id": "1ab2241c43e97bc22420e000a1521e9e",
+        "id": "9d23a2619260a71988e5161681c994de",
         "league": "NBA",
         "sport_key": "basketball_nba",
-        "home": "Utah Jazz",
-        "away": "Boston Celtics",
-        "start": "2027-01-02T02:40:00Z",
+        "home": "Chicago Bulls",
+        "away": "Los Angeles Lakers",
+        "start": "2027-01-03T01:10:00Z",
         "odds": {
-          "Boston Celtics": 1.3355555555555556,
-          "Utah Jazz": 3.4188888888888886
+          "Chicago Bulls": 3.255,
+          "Los Angeles Lakers": 1.3575000000000002
+        }
+      },
+      {
+        "id": "1e7f8e612c3e7710a92ac41b14e3b051",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Oklahoma City Thunder",
+        "away": "Utah Jazz",
+        "start": "2027-01-03T01:10:00Z",
+        "odds": {
+          "Oklahoma City Thunder": 1.17,
+          "Utah Jazz": 5.416666666666667
+        }
+      },
+      {
+        "id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Golden State Warriors",
+        "away": "Brooklyn Nets",
+        "start": "2027-01-03T01:40:00Z",
+        "odds": {
+          "Brooklyn Nets": 3.6525,
+          "Golden State Warriors": 1.3
+        }
+      },
+      {
+        "id": "4689bc57e22f0b88c6634d587940099d",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Phoenix Suns",
+        "away": "Sacramento Kings",
+        "start": "2027-01-03T02:10:00Z",
+        "odds": {
+          "Phoenix Suns": 1.145,
+          "Sacramento Kings": 5.87375
+        }
+      },
+      {
+        "id": "ed918300f9d1e14479a4abc1524783f5",
+        "league": "NBA",
+        "sport_key": "basketball_nba",
+        "home": "Portland Trail Blazers",
+        "away": "Boston Celtics",
+        "start": "2027-01-03T03:10:00Z",
+        "odds": {
+          "Boston Celtics": 1.7716666666666667,
+          "Portland Trail Blazers": 2.0933333333333333
         }
       }
     ]
